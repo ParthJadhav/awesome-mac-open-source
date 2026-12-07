@@ -30,10 +30,22 @@
     "description": "Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files"
   },
   {
+    "name": "OneBrain Rooms",
+    "repo": "0xTaoZ/onebrain-rooms",
+    "category": "developer",
+    "description": "Local-first macOS workspace where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory on existing CLI subscriptions"
+  },
+  {
     "name": "Anki Miner",
     "repo": "0xzerolight/anki_miner",
     "category": "productivity",
     "description": "Desktop app for automated Anki language vocabulary card creation from video, audio, manga and books, in 32 languages"
+  },
+  {
+    "name": "MLXL3",
+    "repo": "0xZKnw/mlxl3",
+    "category": "utilities",
+    "description": "Run EXL3-quantized LLMs locally on Apple Silicon, with an agent that works in your folders, image generation and an OpenAI-compatible server"
   },
   {
     "name": "Quail",
@@ -58,6 +70,12 @@
     "repo": "1989v/muxbar",
     "category": "menubar",
     "description": "Menu bar app for tmux session management — list, attach, kill sessions, live preview, and a closed-lid mode for in-bag work"
+  },
+  {
+    "name": "AMR",
+    "repo": "1orgar/amr",
+    "category": "audio",
+    "description": "Bit-perfect Apple Music server with automatic DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control"
   },
   {
     "name": "Fishing Funds",
@@ -372,6 +390,12 @@
     "description": "This app allows you to control the iTunes volume using volume up and volume down hotkeys"
   },
   {
+    "name": "Volume-Control",
+    "repo": "alberti42/Volume-Control",
+    "category": "audio",
+    "description": "This app allows you to control the iTunes volume using volume up and volume down hotkeys"
+  },
+  {
     "name": "WhatsAppBar",
     "repo": "aldychris/WhatsAppBar",
     "category": "communication",
@@ -400,6 +424,12 @@
     "repo": "alex-cova/Penumbra",
     "category": "editors",
     "description": "Native macOS code editor with a built-in coding agent and integrated debugging"
+  },
+  {
+    "name": "GDrive Backup Tiger",
+    "repo": "AlexanderSmyslowski/gdrive-tiger-backup",
+    "category": "menubar",
+    "description": "Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look"
   },
   {
     "name": "PurrCore",
@@ -454,6 +484,12 @@
     "repo": "alexrosenfeld10/Quickeys",
     "category": "menubar",
     "description": "A mac menu bar app that provides note taking functionality though a quick dropdown menu"
+  },
+  {
+    "name": "Fresher",
+    "repo": "AlexSergey/fresher",
+    "category": "system",
+    "description": "Disk cleaner for developers that explains each category in plain English with a danger level, moves removals to the Trash and makes no network requests"
   },
   {
     "name": "kwant",
@@ -670,6 +706,12 @@
     "repo": "anneheartrecord/dsh-desk-pet",
     "category": "productivity",
     "description": "Desktop pet that mirrors your coding agent's state, with skins generated from a photo of your own pet"
+  },
+  {
+    "name": "OpenCode",
+    "repo": "anomalyco/opencode",
+    "category": "developer",
+    "description": "Open-source AI coding agent with a terminal UI and a beta desktop app for macOS (Apple Silicon and Intel), with build and plan agents for working on your code"
   },
   {
     "name": "vegvisir",
@@ -1356,6 +1398,12 @@
     "description": "Note-taking app made for programmers"
   },
   {
+    "name": "Agent Duel",
+    "repo": "bottomless/agent-duel",
+    "category": "developer",
+    "description": "Runs blind tests of coding models on your own repo. Two hidden models work on the same prompt, you vote before they are named, and the votes build a public leaderboard"
+  },
+  {
     "name": "Earshot",
     "repo": "Bouliw/earshot",
     "category": "menubar",
@@ -1962,6 +2010,12 @@
     "description": "Menu bar battery monitor with real-time charging stats and energy impact insights. ![Freeware][Freeware Icon]"
   },
   {
+    "name": "CresoEdit",
+    "repo": "cresohq/cresoedit",
+    "category": "editors",
+    "description": "GPU-rendered code editor with Git, a terminal, and built-in chat for Claude Code, Codex, Cursor, and other coding agents"
+  },
+  {
     "name": "Screenbar",
     "repo": "crilleengvall/Screenbar",
     "category": "images",
@@ -2040,6 +2094,12 @@
     "description": "Native menu bar app that shows which Claude Code sessions are done, waiting for you or failed, jumps back to the right terminal tab, and tracks usage limits for every account"
   },
   {
+    "name": "mead",
+    "repo": "DaKiLloTh/mead",
+    "category": "utilities",
+    "description": "Native Homebrew GUI for formulae, casks, services and taps, with vulnerability scans, a menu bar update count and App Store updates"
+  },
+  {
     "name": "Mactokio",
     "repo": "dalirnet/mactokio",
     "category": "security",
@@ -2104,6 +2164,12 @@
     "repo": "darrylmorley/whatcable",
     "category": "menubar",
     "description": "Tells you, in plain English, what each USB-C cable plugged into your Mac can do — speed, power, and e-marker info — from the menu bar"
+  },
+  {
+    "name": "dashAI",
+    "repo": "DashAISoftware/dashAI",
+    "category": "utilities",
+    "description": "Train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code, with local LLM chat, RAG and image generation"
   },
   {
     "name": "Sunscreen",
@@ -2262,6 +2328,12 @@
     "description": "Menu bar screenshot tool that reads the text in every capture on-device, titles it automatically and lets you find it later by any word in the image; includes scrolling capture"
   },
   {
+    "name": "Zapthen",
+    "repo": "depthsky2016/zapthen",
+    "category": "menubar",
+    "description": "Menu bar app with a selection action bar, searchable clipboard history, a hold-right-click launcher and menu bar icon hiding"
+  },
+  {
     "name": "EXR Converter",
     "repo": "derek-rein/exr-converter",
     "category": "video",
@@ -2304,6 +2376,24 @@
     "description": "iOS Images Extractor is a Mac app to normalize, decode, and extract images from iOS apps"
   },
   {
+    "name": "DevUtils.app",
+    "repo": "devnoname120/DevUtils-app",
+    "category": "productivity",
+    "description": "DevUtils.app Developer Utilities for macOS"
+  },
+  {
+    "name": "DevToys",
+    "repo": "DevToys-app/DevToys",
+    "category": "developer",
+    "description": "A Swiss Army knife for developers"
+  },
+  {
+    "name": "Dashledge",
+    "repo": "dgruhin-hrizn/dashledge",
+    "category": "productivity",
+    "description": "Live widgets for the Mac desktop and the CORSAIR XENEON EDGE touchscreen"
+  },
+  {
     "name": "Cashew",
     "repo": "dhennessy/OpenCashew",
     "category": "git",
@@ -2320,6 +2410,12 @@
     "repo": "Dhunu/gitOS",
     "category": "git",
     "description": "Git client that automatically picks the right GitHub account for every repository"
+  },
+  {
+    "name": "CleanerXcode",
+    "repo": "didisouzacosta/CleanerXcode",
+    "category": "utilities",
+    "description": "Frees the disk space Xcode leaves behind, such as DerivedData, caches, archives, device support files, and old simulators and runtimes"
   },
   {
     "name": "Crisp",
@@ -2386,6 +2482,12 @@
     "repo": "dirmedmr-alt/ai-access-auditor",
     "category": "security",
     "description": "See and revoke what AI coding agents like Claude Code, Codex and Cursor can access on your Mac"
+  },
+  {
+    "name": "MicStatusAI",
+    "repo": "Disconnecter/MicStatusAI",
+    "category": "menubar",
+    "description": "Native macOS menu bar utility showing the default microphone's mute state and input volume, with mute controls and a configurable global hotkey"
   },
   {
     "name": "Diffusion Bee",
@@ -2748,6 +2850,12 @@
     "description": "The fre:ac audio converter project"
   },
   {
+    "name": "GravityBox",
+    "repo": "Enzoo404/gravitybox",
+    "category": "menubar",
+    "description": "Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing"
+  },
+  {
     "name": "GitSync",
     "repo": "eonist/GitSync",
     "category": "git",
@@ -2779,7 +2887,7 @@
   },
   {
     "name": "Ragdoll Mail",
-    "repo": "erict16/ragdoll-mail",
+    "repo": "erict16/glintmail",
     "category": "email",
     "description": "Open-source IMAP mail client with instant local full-text search and a command line for scripts and AI agents"
   },
@@ -3486,6 +3594,12 @@
     "description": "Runs Apple on-device models behind an OpenAI-compatible API"
   },
   {
+    "name": "Floppeek",
+    "repo": "gfazioli/floppeek",
+    "category": "files",
+    "description": "Quick Look for Amiga files: an .adf disk opens as a Workbench window listing every drawer, an IFF picture shows with its palette and an 8SVX sound plays"
+  },
+  {
     "name": "Ghostty",
     "repo": "ghostty-org/ghostty",
     "category": "terminal",
@@ -4032,10 +4146,22 @@
     "description": "Storage cleaner that sorts caches, game leftovers and editing caches into plain groups and only moves files to the Trash"
   },
   {
+    "name": "DropExe",
+    "repo": "hollowbit-dev/dropexe",
+    "category": "games",
+    "description": "Launcher for Windows games and apps on Apple silicon Macs, built on Wine, with one-click Steam setup and automatic fixes"
+  },
+  {
     "name": "Fileshaper",
     "repo": "hollowbit-dev/fileshaper",
     "category": "video",
     "description": "Offline file toolbox to compress videos to a target size, convert HEIC photos, and merge, split or sign PDFs"
+  },
+  {
+    "name": "Lightshaper",
+    "repo": "hollowbit-dev/lightshaper",
+    "category": "images",
+    "description": "Offline photo editor for RAW and JPEG with sliders, tone curve, masks, looks, Lightroom preset import and batch export. Originals are never changed"
   },
   {
     "name": "Melodyshaper",
@@ -4150,6 +4276,12 @@
     "repo": "huangy7/seshbuddy",
     "category": "developer",
     "description": "Desktop workbench and session explorer for AI coding agents (Claude Code, OpenCode, Codex)"
+  },
+  {
+    "name": "LidKeeper",
+    "repo": "hufuman/LidKeeper",
+    "category": "menubar",
+    "description": "Menu bar app that keeps your MacBook awake with the lid closed, so AI agents like Claude Code are not paused by sleep, and puts it to sleep before it overheats"
   },
   {
     "name": "Nimclip",
@@ -4410,6 +4542,12 @@
     "description": "Unofficial WWDC app for macOS"
   },
   {
+    "name": "Agent Companion",
+    "repo": "Insourcia/agent-companion",
+    "category": "menubar",
+    "description": "Menu bar app that lists every Claude Code session on your Mac with its state and usage quotas, and puts idle sessions to sleep to free memory"
+  },
+  {
     "name": "Mac Screenshot Tracker",
     "repo": "instance01/mac-screenshot-tracker",
     "category": "productivity",
@@ -4420,6 +4558,12 @@
     "repo": "invesalius/invesalius3",
     "category": "images",
     "description": "3D medical imaging reconstruction software"
+  },
+  {
+    "name": "Zen",
+    "repo": "irbis-sh/zen-desktop",
+    "category": "security",
+    "description": "System-wide ad-blocker and privacy guard that works in many apps, not just the browser"
   },
   {
     "name": "CubicBezier",
@@ -5268,6 +5412,12 @@
     "description": "Teach your kids the alphabet and how to type"
   },
   {
+    "name": "Plenty",
+    "repo": "klar-run/plenty",
+    "category": "system",
+    "description": "Honest Mac cleaner that measures disk, memory and CPU with real numbers instead of a score, fixes only what's actually wrong, and moves what it cleans to the Trash so every cleanup can be undone"
+  },
+  {
     "name": "Ao",
     "repo": "klaudiosinani/ao",
     "category": "productivity",
@@ -5362,6 +5512,12 @@
     "repo": "KrauseFx/overkill-for-mac",
     "category": "system",
     "description": "Stop iTunes from opening when you connect your iPhone"
+  },
+  {
+    "name": "Krewbot",
+    "repo": "krewbot-organization/LocalMuse",
+    "category": "email",
+    "description": "Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files"
   },
   {
     "name": "clawpypaste",
@@ -5568,6 +5724,12 @@
     "description": "Free Mac cleaner that explains each item, quarantines what it removes for undo, and includes an app uninstaller, disk map and menu bar monitor"
   },
   {
+    "name": "OpenCaptions",
+    "repo": "leogaudin/opencaptions",
+    "category": "video",
+    "description": "Animated, word-by-word captions for your videos, transcribed on the Mac with Whisper or Parakeet, with nothing uploaded"
+  },
+  {
     "name": "Irvue",
     "repo": "leonspok/Irvue-Screensaver",
     "category": "wallpapers",
@@ -5596,6 +5758,12 @@
     "repo": "LeulAria/volt",
     "category": "editors",
     "description": "Open-source AI code editor built on VS Code (Code - OSS) that runs Claude Code, Codex, OpenCode and Kimi over ACP, with hunk-level keep/undo of agent edits"
+  },
+  {
+    "name": "Bento",
+    "repo": "lhz56/bento",
+    "category": "developer",
+    "description": "Learn how software works: lessons whose code runs, and any GitHub repo as one picture in plain words, using the AI plan you already have"
   },
   {
     "name": "Iconology",
@@ -5898,6 +6066,12 @@
     "description": "macOS app to show you lyric what currently iTunes or Spotify is playing"
   },
   {
+    "name": "Lydie",
+    "repo": "lydiehq/lydie",
+    "category": "notes",
+    "description": "Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases"
+  },
+  {
     "name": "Capso",
     "repo": "lzhgus/Capso",
     "category": "video",
@@ -6018,6 +6192,12 @@
     "description": "Scrolling window manager in the style of niri and PaperWM: windows are columns on a strip you swipe or scroll through"
   },
   {
+    "name": "Bello",
+    "repo": "Makson179/Bello",
+    "category": "developer",
+    "description": "CLI harness that runs a coding agent with optional supervisor, completion reviewer and adversary roles, each configured with its own model, plus optional local trimming of tool output"
+  },
+  {
     "name": "CalmMouse",
     "repo": "Malik1942/CalmMouse",
     "category": "productivity",
@@ -6052,6 +6232,12 @@
     "repo": "Mannafee/zielzeit-scalable-capital",
     "category": "menubar",
     "description": "Menu bar app projecting the year your Scalable Capital portfolio reaches a savings goal, read-only through the official broker CLI"
+  },
+  {
+    "name": "BetterTabMac",
+    "repo": "manuelkuhlin/bettertabmac",
+    "category": "windows",
+    "description": "Windows-style Alt+Tab that lists every window and your recently used browser tabs"
   },
   {
     "name": "NØTH",
@@ -6124,6 +6310,12 @@
     "repo": "marktext/marktext",
     "category": "writing",
     "description": "Realtime preview markdown editor for macOS Windows and Linux"
+  },
+  {
+    "name": "Open Source Store",
+    "repo": "marlon-agents/open-source-store",
+    "category": "system",
+    "description": "Cross-platform open-source app store built on top of GitHub Releases with 204+ curated FOSS apps, SHA-256 verification, and one-click updates"
   },
   {
     "name": "Marp",
@@ -6690,6 +6882,12 @@
     "description": "Execute custom scripts from the MacOS context menu (CTRL+click) in Finder"
   },
   {
+    "name": "Perch",
+    "repo": "mossfinch/perch",
+    "category": "menubar",
+    "description": "Shows coding agent status in the MacBook notch and suggests 30-second stretches while agents work"
+  },
+  {
     "name": "Yaak",
     "repo": "mountain-loop/yaak",
     "category": "developer",
@@ -6862,6 +7060,12 @@
     "repo": "nbolar/PlayStatus",
     "category": "menubar",
     "description": "PlayStatus is a macOS app that allows the control of Spotify and iTunes music playback from the menu bar"
+  },
+  {
+    "name": "Helmr",
+    "repo": "neelrocketbots/helmr",
+    "category": "menubar",
+    "description": "Menu bar app that sets up GitHub Actions self-hosted runners for your private repositories and keeps them working"
   },
   {
     "name": "SwiftMTP",
@@ -7108,6 +7312,12 @@
     "repo": "nodelike/sikemux",
     "category": "editors",
     "description": "Open-source native workspace for coding agents (Claude Code, Codex, OpenCode, Pi), with terminals, Git, an editor and browser tabs beside each chat"
+  },
+  {
+    "name": "Dazzi",
+    "repo": "NomaDamas/AutoRAG-app",
+    "category": "files",
+    "description": "AI file manager that searches inside documents, chats and mail and answers with cited sources"
   },
   {
     "name": "Blink Eye",
@@ -7530,6 +7740,12 @@
     "description": "Password manager that keeps your vault in a local KeePass (KDBX) file or syncs it end-to-end encrypted across devices. A fork of KeePassXC"
   },
   {
+    "name": "OpenWick",
+    "repo": "openwickhq/OpenWick",
+    "category": "finance",
+    "description": "Charting app for stocks, indices, crypto and forex in six markets, with 92 indicators, a screener, alerts and a trade journal; runs locally with no account"
+  },
+  {
     "name": "Markup",
     "repo": "oratis/Markup",
     "category": "writing",
@@ -7608,10 +7824,22 @@
     "description": "Menu bar volume mixer with per-app volume, one-click audio output switching, and Bluetooth headphone control"
   },
   {
+    "name": "Stenografista",
+    "repo": "pantafive/stenografista",
+    "category": "audio",
+    "description": "Records calls from any app and turns them into searchable transcripts with speaker labels and summaries, processed on-device, with a local MCP server for AI agents"
+  },
+  {
     "name": "Papilot",
     "repo": "PapilotAI/papilot",
     "category": "ai",
     "description": "Open-source desktop app where you annotate the compiled PDF, run coding agents like Claude Code, Codex, and Cursor in isolated Git worktrees, and review rendered before-and-after PDF diffs before merging"
+  },
+  {
+    "name": "Tuvora",
+    "repo": "paradox-kush/TuvoraDesktop",
+    "category": "audio",
+    "description": "IPTV player for your own M3U, Xtream Codes and Stalker playlists, with an EPG guide, catch-up, movies and series"
   },
   {
     "name": "apple-mail-mcp",
@@ -7950,6 +8178,12 @@
     "description": "Track Claude Code usage, rate limits, costs, and activity heatmaps"
   },
   {
+    "name": "Hmunmawi",
+    "repo": "priyevsingh/hmunmawi",
+    "category": "menubar",
+    "description": "A free, open-source command center for indie makers: what you won, what to watch, and what to do next, from the menu bar"
+  },
+  {
     "name": "Fenestra",
     "repo": "PRMotorWorks/Fenestra",
     "category": "windows",
@@ -8040,12 +8274,6 @@
     "description": "Text editor for exact sciences with built-in KaTeX/AsciiMath support"
   },
   {
-    "name": "Qingjian 青简",
-    "repo": "qingjian-team/qingjian",
-    "category": "keyboard",
-    "description": "Rust-based cross-platform Pinyin input method that displays translations in the language you are learning alongside candidate words"
-  },
-  {
     "name": "Senrelay",
     "repo": "qingsongcui/ContextCore",
     "category": "developer",
@@ -8082,6 +8310,12 @@
     "description": "Per-app VPN client. Each app can use its own exit or skip the VPN, while Tailscale stays on"
   },
   {
+    "name": "hyper",
+    "repo": "quine-global/hyper",
+    "category": "terminal",
+    "description": "Continuing the \"Hyper\" legacy. Hyper: a terminal built on web technologies. Maintained by Quine. (Mirror of https://git.quineglobal.com/quine-global/hyper.git)"
+  },
+  {
     "name": "Pulse",
     "repo": "qunqin24/Pulse",
     "category": "ai",
@@ -8116,6 +8350,12 @@
     "repo": "qybaihe/mu",
     "category": "ai",
     "description": "Open-source coding agent with a CLI and a desktop app, in which a small judge model makes routine calls such as what enters the context and whether a flagged command was asked for"
+  },
+  {
+    "name": "Transcripted",
+    "repo": "r3dbars/transcripted",
+    "category": "menubar",
+    "description": "Local-first Mac menubar app for meeting notes and hold-to-talk dictation, saved as plain Markdown, with a read-only MCP server"
   },
   {
     "name": "Mixio",
@@ -8352,6 +8592,12 @@
     "description": "Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from"
   },
   {
+    "name": "PaperPull",
+    "repo": "rheeloaded/paperpull",
+    "category": "downloads",
+    "description": "Downloads years of statements and receipts from banks, cards, stores and utilities as PDFs, signing in through a real browser and never paying or changing anything"
+  },
+  {
     "name": "rvc-mac",
     "repo": "riboseinc/cryptode-mac",
     "category": "network",
@@ -8416,18 +8662,6 @@
     "repo": "RocketChat/Rocket.Chat.Electron",
     "category": "communication",
     "description": "Free open source chat system for teams. An alternative to Slack that can also be self hosted"
-  },
-  {
-    "name": "Rockxy",
-    "repo": "RockxyApp/Rockxy",
-    "category": "developer",
-    "description": "Open-source HTTP(S) debugging proxy for intercepting, inspecting, modifying, and replaying requests"
-  },
-  {
-    "name": "Tracexy",
-    "repo": "RockxyApp/Tracexy",
-    "category": "system",
-    "description": "Native, local-first network intelligence for macOS that turns live traffic and saved PCAP or PCAPNG captures into app-aware sessions"
   },
   {
     "name": "LD Manager",
@@ -9198,6 +9432,12 @@
     "description": "Redirect Twitter, YouTube, Reddit, Google Maps, Google Search, and Google Translate to privacy friendly alternatives"
   },
   {
+    "name": "VODForge",
+    "repo": "SnowfallHD/vodforge",
+    "category": "downloads",
+    "description": "Save YouTube videos and playlists as video or audio and browse them in a searchable local library"
+  },
+  {
     "name": "Farol",
     "repo": "snowztech/farol",
     "category": "terminal",
@@ -9340,6 +9580,12 @@
     "repo": "SSBun/Shark",
     "category": "developer",
     "description": "Cursor IDE workspace manager for macOS"
+  },
+  {
+    "name": "SwitchStation Rail",
+    "repo": "sssflow/switchstation-rail-mac",
+    "category": "menubar",
+    "description": "Menu bar app that shows which Claude Code, Codex or Antigravity session is waiting for you, done or working, and brings its window to the front in one click"
   },
   {
     "name": "cctop",
@@ -9540,6 +9786,12 @@
     "description": "Offline dictation into any app, call recording with speaker labels and audio/video file transcription, all on-device with a local speech model"
   },
   {
+    "name": "Bracemark",
+    "repo": "stxapps/bracemark-monorepo",
+    "category": "browsers",
+    "description": "Safari extension for an end-to-end encrypted bookmark manager: save links into lists and tags, encrypted on your Mac before they sync to the web, iOS, and Android apps"
+  },
+  {
     "name": "SubEthaEdit",
     "repo": "subethaedit/SubEthaEdit",
     "category": "editors",
@@ -9604,6 +9856,12 @@
     "repo": "surfine/WindowShade",
     "category": "windows",
     "description": "Double-click a title bar and the window rolls up into a thin bar where it was, with pinned previews and Picture in Picture"
+  },
+  {
+    "name": "MacGet",
+    "repo": "Suryansh-Codes2209/Macget",
+    "category": "downloads",
+    "description": "Native download manager that learns each host's connection limit, resumes dropped downloads, catches browser downloads, and handles video and BitTorrent"
   },
   {
     "name": "Torrent Preview",
@@ -9676,6 +9934,12 @@
     "repo": "swiftyfinch/Rugby",
     "category": "utilities",
     "description": "🏈 Cache CocoaPods for faster rebuild and indexing Xcode project"
+  },
+  {
+    "name": "Yazi",
+    "repo": "sxyazi/yazi",
+    "category": "terminal",
+    "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O"
   },
   {
     "name": "Screenize",
@@ -9754,6 +10018,12 @@
     "repo": "tancheng33/tingo",
     "category": "audio",
     "description": "Open-source meeting notes app that records any call, transcribes it and tells speakers apart on device, and writes minutes whose every point links back to the original audio, using the LLM you choose"
+  },
+  {
+    "name": "spotube",
+    "repo": "team-spotube/spotube",
+    "category": "audio",
+    "description": "🎧 Open source music streaming app! Available for both desktop & mobile"
   },
   {
     "name": "Local Transcriber",
@@ -9906,6 +10176,12 @@
     "description": "Desktop app that uses the paperless API to manage your document scans"
   },
   {
+    "name": "Finder Address Bar",
+    "repo": "Thominho/finder-address-bar",
+    "category": "files",
+    "description": "Windows Explorer-style editable address bar for every Finder window: type or paste a path and press Enter to go there"
+  },
+  {
     "name": "Shifty",
     "repo": "thompsonate/Shifty",
     "category": "menubar",
@@ -9934,6 +10210,12 @@
     "repo": "tianma-if/edgeever",
     "category": "notes",
     "description": "Open-source note-taking and knowledge workspace with self-hosting, multi-device sync, and MCP integration"
+  },
+  {
+    "name": "Whoprrr",
+    "repo": "ticodb/whoprrr",
+    "category": "menubar",
+    "description": "One menu bar app instead of six utilities: window snapping, clipboard history, key and mouse remaps, system EQ, a virtual mic and display control, with recipes that switch your setup when your gear changes. Apple Silicon"
   },
   {
     "name": "Monitor Bar",
@@ -10246,6 +10528,12 @@
     "repo": "Undermove/meridian-browser",
     "category": "browsers",
     "description": "Open-source Arc-style browser built on Chromium with spaces, pinned tabs, a command bar, one-click import from Arc and Chrome, and a built-in MCP server for AI agents"
+  },
+  {
+    "name": "Cublet",
+    "repo": "Undertone0809/Cublet",
+    "category": "system",
+    "description": "Open-source macOS disk space analyzer with treemap explorer, scan-to-scan Growth diffs backed by a Rust scanner and local SQLite index, app leftover review, and a local stdio MCP server for coding agents"
   },
   {
     "name": "ungoogled-chromium",
@@ -10998,6 +11286,12 @@
     "description": "Menu bar app that plays mechanical keyboard sounds as you type, and mouse sounds as you click, drag and scroll"
   },
   {
+    "name": "magpie",
+    "repo": "yetone/magpie",
+    "category": "menubar",
+    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over"
+  },
+  {
     "name": "Runner",
     "repo": "yicheng47/runner",
     "category": "developer",
@@ -11128,6 +11422,12 @@
     "repo": "Yvsleyen00941/Cockpit",
     "category": "menubar",
     "description": "Unified productivity heads-up display for macOS and iPadOS consolidating Calendar, Music, Notion, and Mail into a modular control surface"
+  },
+  {
+    "name": "Needle",
+    "repo": "Yvsleyen00941/Needle",
+    "category": "audio",
+    "description": "Shows what's playing in the empty corner beside the Dock: the cover, with the title in its own colour"
   },
   {
     "name": "Tape",
@@ -11286,6 +11586,18 @@
     "description": "Rule-based proxy app for macOS"
   },
   {
+    "name": "Lumerist",
+    "repo": "ziago/Lumerist",
+    "category": "images",
+    "description": "Hold a key and turn the mouse wheel or swipe on the trackpad to move a Lightroom Classic Develop slider"
+  },
+  {
+    "name": "Zigzag",
+    "repo": "ZigaoWang/zigzag",
+    "category": "browsers",
+    "description": "Lightweight native browser built on WebKit, with sidebar tabs organized into spaces, split view, Arc import, and Chrome and Firefox extensions"
+  },
+  {
     "name": "JackMate",
     "repo": "zinc75/JackMate",
     "category": "audio",
@@ -11302,6 +11614,12 @@
     "repo": "ziulev/pomodoro-cycle-app",
     "category": "productivity",
     "description": "Pomodoro Cycle for macOS"
+  },
+  {
+    "name": "CaptuocrToy",
+    "repo": "Zkffkah/CaptuocrToy",
+    "category": "design",
+    "description": "A modify version of CaptuocrToy to enable one key ocr to clipboard function"
   },
   {
     "name": "Bzz",
